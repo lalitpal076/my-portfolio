@@ -12,7 +12,7 @@ export const personalInfo = {
   github: "https://github.com/lalitpal076",
   linkedin: "https://www.linkedin.com/in/lalitkumar076/",
   leetcode: "https://leetcode.com",
-  resumeUrl: "/lalitSresume.pdf",
+  resumeUrl: "/Lalit_s_Resume.pdf",
   profileImage: "/imagePost.jpg", 
   status: "Available for Full-time Roles & Internships",
   about: `I am a Computer Science & Engineering graduate with a strong foundation in Data Structures, Algorithms, and Full Stack Web Development. I enjoy building performant web applications using the MERN stack (MongoDB, Express.js, React, Node.js) with clean responsive UI using Tailwind CSS. With strong proficiency in C++ and JavaScript, I focus on writing maintainable, well-structured code and solving real-world engineering problems.`
