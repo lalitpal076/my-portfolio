@@ -140,65 +140,111 @@ export const skillCategories = [
 
 export const projects = [
   {
-    id: "devpulse",
-    title: "DevPulse – Developer Collaboration Platform",
-    category: "MERN",
-    featured: true,
-    description: "A full-stack collaborative platform for developers to share technical blogs, showcase projects, and engage in discussions with real-time feedback.",
-    highlights: [
-      "Built RESTful APIs in Express.js with JWT authentication and secure password hashing.",
-      "Implemented MongoDB database models and queries with schema validation.",
-      "Designed responsive UI in React + Tailwind CSS with React Router for seamless navigation."
-    ],
-    techStack: ["React", "Node.js", "Express.js", "MongoDB", "Tailwind CSS", "React Router", "JWT"],
-    githubUrl: "https://github.com",
-    liveUrl: "https://example.com"
+  id: "invflow",
+  title: "InvFlow – Inventory Management Platform",
+  category: "MERN-lite",
+  featured: true,
+  description: "A full-stack inventory management web app to track, update, and manage product workflows with session-based authentication and responsive UI.",
+  highlights: [
+    "Developed RESTful APIs in pure Node.js (http module) with session-based authentication using cookies.",
+    "Integrated MongoDB database with schema validation and CRUD operations for inventory items.",
+    "Built responsive UI in React + Tailwind CSS with React Router for seamless navigation and dashboard flows."
+  ],
+  techStack: ["React", "Tailwind CSS", "React Router", "Node.js (http)", "MongoDB", "Cookies (session-based)"],
+  githubUrl: "https://github.com/lalitpal076/invflow", 
+  liveUrl: "https://inventryflow.vercel.app/"
   },
   {
-    id: "algoview",
-    title: "AlgoVisualizer – Interactive Algorithm Suite",
-    category: "C/C++ & Algorithms",
-    featured: true,
-    description: "Interactive visualizer for Graph algorithms (Dijkstra, BFS, DFS), Sorting algorithms, and Binary Search Trees designed to aid DSA learning.",
-    highlights: [
-      "Implemented core algorithm logic with step-by-step state animations.",
-      "Visual execution timeline with adjustable speed and custom array generators.",
-      "Clean, distraction-free interface built with React and Tailwind CSS."
-    ],
-    techStack: ["C++", "JavaScript", "React", "Tailwind CSS", "Data Structures"],
-    githubUrl: "https://github.com",
-    liveUrl: "https://example.com"
+  id: "lead-dashboard",
+  title: "Lead Management Dashboard",
+  category: "Frontend",
+  featured: true,
+  description: "A React + Tailwind dashboard to manage leads with status tracking, filtering, and search functionality.",
+  highlights: [
+    "Built responsive UI with React + Tailwind CSS.",
+    "Implemented lead addition and status marking (New, Follow Up, Converted).",
+    "Enabled filtering and instant search for efficient lead management.",
+    "Seamless navigation using React Router."
+  ],
+  techStack: ["React", "Tailwind CSS", "React Router"],
+  githubUrl: "https://github.com/lalitpal076/lead-management-dashboard",  
+  liveUrl: "https://lead-management-dashboard-delta.vercel.app/"
   },
   {
-    id: "nexus-store",
-    title: "NexusStore – Modern E-Commerce Platform",
-    category: "MERN",
-    featured: true,
-    description: "End-to-end full-stack e-commerce web application featuring product catalogs, category filtering, cart management, and order history tracking.",
-    highlights: [
-      "Architected modular Express backend connected to MongoDB with schema validation.",
-      "Integrated client-side state caching, optimistic UI updates, and instant search filter.",
-      "Clean product view with image gallery, review system, and checkout flow."
-    ],
-    techStack: ["React", "Tailwind CSS", "Node.js", "Express", "MongoDB", "React Router"],
-    githubUrl: "https://github.com",
-    liveUrl: "https://example.com"
-  },
-  {
-    id: "taskflow",
-    title: "TaskFlow – Agile Kanban & Productivity App",
-    category: "Frontend",
-    featured: false,
-    description: "A lightweight Kanban board web application for task tracking, sprint planning, priority tagging, and workflow organization.",
-    highlights: [
-      "Custom drag-and-drop state management with persistent LocalStorage / REST synchronization.",
-      "Filtering by priority tags, deadlines, and search terms with clean modal dialogs.",
-      "Minimalist design with responsive desktop/mobile support."
-    ],
-    techStack: ["React", "Tailwind CSS", "React Router", "LocalStorage API"],
-    githubUrl: "https://github.com",
-    liveUrl: "https://example.com"
-  },
+  id: "texttool",
+  title: "TextTool – Quick Text Utility App",
+  category: "Frontend",
+  featured: true,
+  description: "A React + Vite based utility app for fast text operations with a clean and minimal UI.",
+  highlights: [
+    "Developed with React + Vite for optimized performance.",
+    "Implemented quick text processing features with a simple workflow.",
+    "Designed a clean, minimal UI using Tailwind CSS."
+  ],
+  techStack: ["React", "Vite", "Bootstrap"],
+  githubUrl: "https://github.com/lalitpal076/TextTool",   // apna actual repo link yaha daalna
+  liveUrl: "https://text-tool-delta.vercel.app/"
+}
+  // {
+  //   id: "devpulse",
+  //   title: "DevPulse – Developer Collaboration Platform",
+  //   category: "MERN",
+  //   featured: true,
+  //   description: "A full-stack collaborative platform for developers to share technical blogs, showcase projects, and engage in discussions with real-time feedback.",
+  //   highlights: [
+  //     "Built RESTful APIs in Express.js with JWT authentication and secure password hashing.",
+  //     "Implemented MongoDB database models and queries with schema validation.",
+  //     "Designed responsive UI in React + Tailwind CSS with React Router for seamless navigation."
+  //   ],
+  //   techStack: ["React", "Node.js", "Express.js", "MongoDB", "Tailwind CSS", "React Router", "JWT"],
+  //   githubUrl: "https://github.com",
+  //   liveUrl: "https://example.com"
+  // },
+  // {
+  //   id: "algoview",
+  //   title: "AlgoVisualizer – Interactive Algorithm Suite",
+  //   category: "C/C++ & Algorithms",
+  //   featured: true,
+  //   description: "Interactive visualizer for Graph algorithms (Dijkstra, BFS, DFS), Sorting algorithms, and Binary Search Trees designed to aid DSA learning.",
+  //   highlights: [
+  //     "Implemented core algorithm logic with step-by-step state animations.",
+  //     "Visual execution timeline with adjustable speed and custom array generators.",
+  //     "Clean, distraction-free interface built with React and Tailwind CSS."
+  //   ],
+  //   techStack: ["C++", "JavaScript", "React", "Tailwind CSS", "Data Structures"],
+  //   githubUrl: "https://github.com",
+  //   liveUrl: "https://example.com"
+  // },
+  // {
+  //   id: "nexus-store",
+  //   title: "NexusStore – Modern E-Commerce Platform",
+  //   category: "MERN",
+  //   featured: true,
+  //   description: "End-to-end full-stack e-commerce web application featuring product catalogs, category filtering, cart management, and order history tracking.",
+  //   highlights: [
+  //     "Architected modular Express backend connected to MongoDB with schema validation.",
+  //     "Integrated client-side state caching, optimistic UI updates, and instant search filter.",
+  //     "Clean product view with image gallery, review system, and checkout flow."
+  //   ],
+  //   techStack: ["React", "Tailwind CSS", "Node.js", "Express", "MongoDB", "React Router"],
+  //   githubUrl: "https://github.com",
+  //   liveUrl: "https://example.com"
+  // },
+  // {
+  //   id: "taskflow",
+  //   title: "TaskFlow – Agile Kanban & Productivity App",
+  //   category: "Frontend",
+  //   featured: false,
+  //   description: "A lightweight Kanban board web application for task tracking, sprint planning, priority tagging, and workflow organization.",
+  //   highlights: [
+  //     "Custom drag-and-drop state management with persistent LocalStorage / REST synchronization.",
+  //     "Filtering by priority tags, deadlines, and search terms with clean modal dialogs.",
+  //     "Minimalist design with responsive desktop/mobile support."
+  //   ],
+  //   techStack: ["React", "Tailwind CSS", "React Router", "LocalStorage API"],
+  //   githubUrl: "https://github.com",
+  //   liveUrl: "https://example.com"
+  // },
   // {
   //   id: "cpp-kvstore",
   //   title: "FastKV – In-Memory C++ Key-Value Store",
